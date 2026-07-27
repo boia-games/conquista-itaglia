@@ -68,7 +68,9 @@
   "Avellino": "Campania",
   "Trento": "Trentino-Alto Adige",
   "Alessandria": "Piemonte",
-  "Pavia": "Lombardia"
+  "Pavia": "Lombardia",
+  "Brescia": "Lombardia",
+  "Bergamo": "Lombardia"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -701,6 +703,25 @@
     "Pavia"
    ],
    "image": "images/31-Alessandria-Pavia.webp",
+   "result": {
+    "scores": {
+     "Alessandria": 24,
+     "Pavia": 31
+    },
+    "winner": "Pavia",
+    "losers": [
+     "Alessandria"
+    ]
+   }
+  },
+  {
+   "day": 32,
+   "type": "duel",
+   "contenders": [
+    "Brescia",
+    "Bergamo"
+   ],
+   "image": "images/32-Brescia-Bergamo.webp",
    "result": null
   }
  ]
