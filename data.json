@@ -70,7 +70,17 @@
   "Alessandria": "Piemonte",
   "Pavia": "Lombardia",
   "Brescia": "Lombardia",
-  "Bergamo": "Lombardia"
+  "Bergamo": "Lombardia",
+  "Torino": "Piemonte",
+  "Asti": "Piemonte",
+  "Latina": "Lazio",
+  "Pisa": "Toscana",
+  "Savona": "Liguria",
+  "Ogliastra": "Sardegna",
+  "Bologna": "Emilia-Romagna",
+  "Pistoia": "Toscana",
+  "Piacenza": "Emilia-Romagna",
+  "Lodi": "Lombardia"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -722,6 +732,160 @@
     "Bergamo"
    ],
    "image": "images/32-Brescia-Bergamo.webp",
+   "result": {
+    "scores": {
+     "Brescia": 49,
+     "Bergamo": 41
+    },
+    "winner": "Brescia",
+    "losers": [
+     "Bergamo"
+    ]
+   }
+  },
+  {
+   "day": 33,
+   "type": "duel",
+   "contenders": [
+    "Torino",
+    "Asti"
+   ],
+   "image": "images/33-Torino-Asti.webp",
+   "result": {
+    "scores": {
+     "Torino": 31,
+     "Asti": 33
+    },
+    "winner": "Asti",
+    "losers": [
+     "Torino"
+    ]
+   }
+  },
+  {
+   "day": 34,
+   "type": "duel",
+   "contenders": [
+    "Latina",
+    "Roma"
+   ],
+   "image": "images/34-Latina-Roma.webp",
+   "result": {
+    "scores": {
+     "Latina": 68,
+     "Roma": 21
+    },
+    "winner": "Latina",
+    "losers": [
+     "Roma"
+    ]
+   }
+  },
+  {
+   "day": 35,
+   "type": "duel",
+   "contenders": [
+    "Pisa",
+    "Latina"
+   ],
+   "image": "images/35-Pisa-Latina.webp",
+   "result": {
+    "scores": {
+     "Pisa": 62,
+     "Latina": 12
+    },
+    "winner": "Pisa",
+    "losers": [
+     "Latina"
+    ]
+   }
+  },
+  {
+   "day": 36,
+   "type": "duel",
+   "contenders": [
+    "Parma",
+    "Ferrara"
+   ],
+   "image": "images/36-Parma-Ferrara.webp",
+   "result": {
+    "scores": {
+     "Parma": 58,
+     "Ferrara": 29
+    },
+    "winner": "Parma",
+    "losers": [
+     "Ferrara"
+    ]
+   }
+  },
+  {
+   "day": 37,
+   "type": "duel",
+   "contenders": [
+    "Savona",
+    "Imperia"
+   ],
+   "image": "images/37-Savona-Imperia.webp",
+   "result": {
+    "scores": {
+     "Savona": 19,
+     "Imperia": 48
+    },
+    "winner": "Imperia",
+    "losers": [
+     "Savona"
+    ]
+   }
+  },
+  {
+   "day": 38,
+   "type": "duel",
+   "contenders": [
+    "Ogliastra",
+    "Sassari"
+   ],
+   "image": "images/38-Ogliastra-Sassari.webp",
+   "result": {
+    "scores": {
+     "Ogliastra": 14,
+     "Sassari": 31
+    },
+    "winner": "Sassari",
+    "losers": [
+     "Ogliastra"
+    ]
+   }
+  },
+  {
+   "day": 39,
+   "type": "duel",
+   "contenders": [
+    "Bologna",
+    "Pistoia"
+   ],
+   "image": "images/39-Bologna-Pistoia.webp",
+   "result": {
+    "scores": {
+     "Bologna": 64,
+     "Pistoia": 1
+    },
+    "winner": "Bologna",
+    "losers": [
+     "Pistoia"
+    ]
+   }
+  },
+  {
+   "day": 40,
+   "type": "bonus",
+   "contenders": [
+    "Piacenza",
+    "Parma",
+    "Pavia",
+    "Lodi"
+   ],
+   "image": "images/40-BONUS-Piacenza-Parma-Pavia-Lodi.webp",
    "result": null
   }
  ]
