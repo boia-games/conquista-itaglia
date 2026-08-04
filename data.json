@@ -80,7 +80,9 @@
   "Bologna": "Emilia-Romagna",
   "Pistoia": "Toscana",
   "Piacenza": "Emilia-Romagna",
-  "Lodi": "Lombardia"
+  "Lodi": "Lombardia",
+  "Sondrio": "Lombardia",
+  "Bolzano": "Trentino-Alto Adige"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -886,6 +888,29 @@
     "Lodi"
    ],
    "image": "images/40-BONUS-Piacenza-Parma-Pavia-Lodi.webp",
+   "result": {
+    "scores": {
+     "Piacenza": 1,
+     "Parma": 38,
+     "Pavia": 11,
+     "Lodi": 0
+    },
+    "winner": "Parma",
+    "losers": [
+     "Piacenza",
+     "Pavia",
+     "Lodi"
+    ]
+   }
+  },
+  {
+   "day": 41,
+   "type": "duel",
+   "contenders": [
+    "Sondrio",
+    "Bolzano"
+   ],
+   "image": "images/41-Sondrio-Bolzano.webp",
    "result": null
   }
  ]
