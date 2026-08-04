@@ -2,7 +2,11 @@
 """Trova ed estrae il post "Giorno N" di r/ITAGLIA senza usare un browser.
 
     python3 tools/fetch_post.py 31            # -> JSON su stdout
+    python3 tools/fetch_post.py <permalink>   # stesso JSON, post indicato per URL
     python3 tools/fetch_post.py 31 --check    # verifica il parser sui giorni gia' noti
+
+Il feed del subreddit tiene solo gli ultimi 100 post: per recuperare giorni piu'
+vecchi si passa direttamente il permalink, che espone lo stesso markup su .rss.
 
 Perche' RSS e non .json: dal 2026 Reddit risponde 403 alle chiamate .json fatte con
 curl (qualunque User-Agent), mentre i feed .rss restano accessibili. Anche il feed
@@ -228,6 +232,24 @@ def find_post(day):
     return None
 
 
+def find_post_by_url(url):
+    """Post indicato per permalink: la .rss del post espone lo stesso markup.
+
+    Le entry sono il post seguito dai commenti, quindi si tiene la prima entry
+    dell'autore; il numero del giorno si legge dal titolo.
+    """
+    feed = url.split("?")[0].rstrip("/") + "/.rss"
+    root = ET.fromstring(fetch(feed))
+    for e in root.findall("a:entry", NS):
+        f = entry_fields(e)
+        if f["author"].lower() != AUTHOR.lower():
+            continue
+        m = TITLE_RE.search(f["title"])
+        if m:
+            return f, int(m.group(1))
+    return None, None
+
+
 def extract(f, day):
     contenders, kind = parse_contenders(f["content"], day)
     prev = parse_previous(f["content"])
@@ -302,14 +324,28 @@ def check():
 def main():
     if "--check" in sys.argv:
         return check()
-    if len(sys.argv) < 2 or not sys.argv[1].isdigit():
+    if len(sys.argv) < 2:
         print(__doc__, file=sys.stderr)
         return 1
-    day = int(sys.argv[1])
-    try:
-        f = find_post(day)
-    except RuntimeError as e:
-        print(f"ERRORE RETE: {e}", file=sys.stderr)
+    arg = sys.argv[1]
+    if arg.startswith("http"):
+        try:
+            f, day = find_post_by_url(arg)
+        except Exception as e:
+            print(f"ERRORE RETE: {e}", file=sys.stderr)
+            return 1
+        if f is None:
+            print(f"nessun post di u/{AUTHOR} in {arg}", file=sys.stderr)
+            return 2
+    elif arg.isdigit():
+        day = int(arg)
+        try:
+            f = find_post(day)
+        except RuntimeError as e:
+            print(f"ERRORE RETE: {e}", file=sys.stderr)
+            return 1
+    else:
+        print(__doc__, file=sys.stderr)
         return 1
     if f is None:
         print(f"Giorno {day} non ancora pubblicato", file=sys.stderr)
