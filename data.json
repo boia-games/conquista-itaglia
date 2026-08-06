@@ -911,6 +911,25 @@
     "Bolzano"
    ],
    "image": "images/41-Sondrio-Bolzano.webp",
+   "result": {
+    "scores": {
+     "Sondrio": 65,
+     "Bolzano": 11
+    },
+    "winner": "Sondrio",
+    "losers": [
+     "Bolzano"
+    ]
+   }
+  },
+  {
+   "day": 42,
+   "type": "duel",
+   "contenders": [
+    "Imperia",
+    "Asti"
+   ],
+   "image": "images/42-Imperia-Asti.webp",
    "result": null
   }
  ]
