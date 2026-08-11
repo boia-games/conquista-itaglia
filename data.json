@@ -84,7 +84,8 @@
   "Sondrio": "Lombardia",
   "Bolzano": "Trentino-Alto Adige",
   "Crotone": "Calabria",
-  "Cosenza": "Calabria"
+  "Cosenza": "Calabria",
+  "Reggio Calabria": "Calabria"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -970,6 +971,25 @@
     "Siracusa"
    ],
    "image": "images/44-Agrigento-Siracusa.webp",
+   "result": {
+    "scores": {
+     "Agrigento": 9,
+     "Siracusa": 46
+    },
+    "winner": "Siracusa",
+    "losers": [
+     "Agrigento"
+    ]
+   }
+  },
+  {
+   "day": 45,
+   "type": "duel",
+   "contenders": [
+    "Vibo Valentia",
+    "Reggio Calabria"
+   ],
+   "image": "images/45-ViboValentia-ReggioCalabria.webp",
    "result": null
   }
  ]
