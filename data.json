@@ -82,7 +82,9 @@
   "Piacenza": "Emilia-Romagna",
   "Lodi": "Lombardia",
   "Sondrio": "Lombardia",
-  "Bolzano": "Trentino-Alto Adige"
+  "Bolzano": "Trentino-Alto Adige",
+  "Crotone": "Calabria",
+  "Cosenza": "Calabria"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -930,6 +932,25 @@
     "Asti"
    ],
    "image": "images/42-Imperia-Asti.webp",
+   "result": {
+    "scores": {
+     "Imperia": 32,
+     "Asti": 39
+    },
+    "winner": "Asti",
+    "losers": [
+     "Imperia"
+    ]
+   }
+  },
+  {
+   "day": 43,
+   "type": "duel",
+   "contenders": [
+    "Crotone",
+    "Cosenza"
+   ],
+   "image": "images/43-Crotone-Cosenza.webp",
    "result": null
   }
  ]
