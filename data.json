@@ -951,6 +951,25 @@
     "Cosenza"
    ],
    "image": "images/43-Crotone-Cosenza.webp",
+   "result": {
+    "scores": {
+     "Crotone": 42,
+     "Cosenza": 14
+    },
+    "winner": "Crotone",
+    "losers": [
+     "Cosenza"
+    ]
+   }
+  },
+  {
+   "day": 44,
+   "type": "duel",
+   "contenders": [
+    "Agrigento",
+    "Siracusa"
+   ],
+   "image": "images/44-Agrigento-Siracusa.webp",
    "result": null
   }
  ]
