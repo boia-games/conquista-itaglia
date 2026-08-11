@@ -85,7 +85,8 @@
   "Bolzano": "Trentino-Alto Adige",
   "Crotone": "Calabria",
   "Cosenza": "Calabria",
-  "Reggio Calabria": "Calabria"
+  "Reggio Calabria": "Calabria",
+  "Barletta-Andria-Trani": "Puglia"
  },
  "regionColors": {
   "Piemonte": "#ffe680",
@@ -990,6 +991,25 @@
     "Reggio Calabria"
    ],
    "image": "images/45-ViboValentia-ReggioCalabria.webp",
+   "result": {
+    "scores": {
+     "Vibo Valentia": 29,
+     "Reggio Calabria": 25
+    },
+    "winner": "Vibo Valentia",
+    "losers": [
+     "Reggio Calabria"
+    ]
+   }
+  },
+  {
+   "day": 46,
+   "type": "duel",
+   "contenders": [
+    "Matera",
+    "Barletta-Andria-Trani"
+   ],
+   "image": "images/46-Matera-BarlettaAndriaTrani.webp",
    "result": null
   }
  ]
